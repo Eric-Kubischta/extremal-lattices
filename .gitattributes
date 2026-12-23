@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.pdf binary
+grams/** linguist-generated=true
+similarities/** linguist-generated=true
+vectors/** linguist-generated=true
+*.m linguist-language=Magma
