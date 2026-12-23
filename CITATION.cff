@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the research announcement and include the matrix ID."
+type: dataset
+title: "Extremal lattices from quantum stabilizer codes"
+authors:
+  - family-names: Kubischta
+    given-names: Eric
+    affiliation: Florida State University
+  - family-names: Teixeira
+    given-names: Ian
+    affiliation: University of California San Diego
+keywords:
+  - extremal lattices
+  - unimodular lattices
+  - strongly modular lattices
+  - quantum stabilizer codes
+  - Gram matrices
+  - Magma

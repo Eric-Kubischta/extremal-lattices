@@ -1,0 +1,276 @@
+\documentclass[11pt,letterpaper]{amsart}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage[letterpaper,textwidth=6.30in,textheight=9.27in,centering,headsep=16pt]{geometry}
+\usepackage[hidelinks,pdfauthor={Eric Kubischta and Ian Teixeira},
+ pdftitle={Extremal lattices from quantum stabilizer codes},
+ pdfsubject={Research announcement}]{hyperref}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\GG}{\Gamma_{72}}
+\newcommand{\EE}{\mathcal E}
+\newcommand{\floor}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newtheorem{theorem}{Theorem}
+\title{Extremal lattices from quantum stabilizer codes}
+\author{Eric Kubischta}
+\author{Ian Teixeira}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-10pt}
+\begin{center}\small\textsc{Research announcement}\quad$\cdot$\quad December 23, 2026\end{center}
+\smallskip
+
+\noindent
+From one quantum stabilizer code we construct six pairwise nonisometric
+extremal even unimodular lattices in rank~72. They comprise Nebe's $\GG$
+and five new classes. In rank~48 we obtain a fifth class. In rank~88, where
+Sakamoto announced existence in September 2026~\cite{S}, a single code gives
+$2^{182}$ classes and a larger family gives more than $2^{256}$. Our method
+attains the extremal minimum for $62$ pairs of level and rank across ten levels.
+
+\smallskip
+\noindent\textbf{Verification.}
+We supply Gram matrices and computational certificates for extremality
+and nonisometry in ranks~48 and~72. The full paper will give the general
+construction and counting arguments.
+
+\section{Even unimodular lattices}
+
+Let $\EE_n$ denote the isometry classes of positive definite even unimodular
+lattices of rank $n$ and minimum squared length $\mu=2+2\floor{n/24}$.
+Isometries need not preserve the code.
+
+\begin{theorem}
+We attain the extremal minimum in every multiple of eight
+from $24$ through~$88$. The third column counts the classes obtained
+from one fixed stabilizer code in each rank.
+\end{theorem}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.02}
+\begin{tabular*}{.88\linewidth}{@{\extracolsep{\fill}}rrcc@{}}
+\toprule
+Rank $n$ & $\mu$ & One fixed code & $|\EE_n|$\\
+\midrule
+24 & 4 & $1$ & $=1$\\
+32 & 4 & $\ge 73$ & $\ge 512$\\
+40 & 4 & $\ge 1\,143\,023\,838$ & $\ge 1\,143\,023\,838$\\
+48 & 6 & $\ge 2$ & $\ge 5$\\
+56 & 6 & $2^{59}+2^{31}+2^{16}$ & $>7.03\cdot 10^{18}$\\
+64 & 6 & $2^{115}$ & $>2^{537}$\\
+72 & 8 & $\ge 6$ & $\ge 6$\\
+80 & 8 & $2^{115}$ & $>2^{137}$\\
+88 & 8 & $2^{182}$ & $>2^{256}$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\smallskip
+All $64$ choices in rank~24 recover the Leech lattice. In rank~40 a proof by
+hand gives at least $1\,102\,920\,636$ classes. A finite computation gives the stronger bound above.
+
+\begin{theorem}
+There is a fifth class $[L]\in\EE_{48}$ distinct from the classes of
+$P_{48p},P_{48q},P_{48n}$ and $P_{48m}$~\cite{N48}.
+The lattice $L$ admits an isometry $R$ of order $15$ with $\dim\ker(R^3-I)=8$.
+\end{theorem}
+
+We also announce $|N_{\Aut(L)}(\langle R^3\rangle)|=60$.
+Four codes suffice for all five classes, one giving both $P_{48m}$ and
+$P_{48n}$. Whether one code suffices for all five remains open.
+
+\begin{theorem}
+The lattices $A,C,D,G,B$ and $\GG$ represent six distinct classes in $\EE_{72}$.
+\end{theorem}
+
+\noindent\textit{Announced results (proofs in the full paper).}
+The five new lattices have the full automorphism group orders listed below.
+Exactly four classes in $\EE_{72}$ admit a subgroup $A_5$ whose involutions
+have trace $-24$. They are represented by $A,C,D,G$.
+
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Lattice & $A$ & $C$ & $D$ & $G$ & $B$ & $\GG$~\cite{N72,NAut}\\
+\midrule
+$|\Aut|$ & $3\,600$ & $1\,440$ & $23\,040$ & $57\,600$ & $115\,200$ & $5\,241\,600$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\newpage
+\section{One stabilizer, many lattices}
+
+In the binary unimodular case we start with an even unimodular lattice $M$.
+We identify the symplectic space of Pauli labels with $M/2M$, using the
+inner product modulo two. Commuting stabilizer checks span a space $S$
+on which this pairing vanishes. We further require $(v,v)\equiv0\pmod4$
+whenever $v\bmod 2M\in S$. We seek even unimodular lattices $L$ satisfying
+\[
+                 2L\subseteq M,\qquad (2L+2M)/2M=S .
+\]
+Changing representatives modulo $4M$ can change both the minimum and the
+isometry class. For some codes every admissible choice is extremal. For others
+we must select representatives that exclude short vectors.
+
+\smallskip
+\noindent\textbf{Rank 72.}
+One $[[36,4,2]]$ code gives at least $450\,591\,368$ embedded copies of
+the six classes in Theorem~3. Each has $6\,218\,175\,600$ shortest vectors.
+Nebe and Parker proved uniqueness for the classical tripling construction
+from a single Leech polarization~\cite{NP}. Our three components allow
+different identifications of their binary quotients.
+
+\smallskip
+\noindent\textbf{Rank 64.}
+For one $[[32,16,2]]$ code the isometry classes are in bijection with
+the binary strings of length $115$. The accompanying Magma function
+returns a Gram matrix for any such string. One parity test on the $816\,000$
+short lines of a common overlattice excludes norms two and four for every
+output. Varying the code gives an explicitly indexed family of more than
+$2^{185}$ classes.
+
+A uniform counting theorem applied to an explicit finite collection of
+inputs gives more than $2^{509}$ classes without a mass formula. Applying
+the same theorem with King's mass for rootless even unimodular lattices
+of rank~32~\cite{King} gives more than $2^{537}$. These bounds overlap.
+
+\smallskip
+\noindent\textbf{Ranks 56, 80 and 88.}
+All three bounds come from counting explicit families.
+In rank~88 we also recover both examples of~\cite{S}.
+
+\section{Extremal lattices at ten levels}
+
+For squarefree $\ell$, an even integral lattice $L$ is strongly
+$\ell$-modular if $d^{-1/2}(L\cap dL^*)\cong L$ for every $d\mid\ell$.
+Here $L^*$ denotes the dual. For these levels the extremal minimum is
+\[
+ b_\ell(n)=2+2\floor{\frac{n\,\sigma_1(\ell)}{24\,\sigma_0(\ell)}},
+ \qquad \sigma_i(\ell)=\sum_{d\mid\ell}d^i .
+\]
+\begin{theorem}
+We obtain extremal even strongly modular lattices for all pairs below,
+including Coxeter--Todd at level~$3$ and the Tits lattice at level~$5$.
+\end{theorem}
+
+\begin{center}\small
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}rlrl@{}}
+\toprule
+$\ell$ & Ranks & $\ell$ & Ranks\\
+\midrule
+1 & 24, 32, 40, 48, 56, 64, 72, 80, 88 & 7 & 6, 8, 10, 14, 16, 20, 22\\
+2 & 16, 20, 24, 28, 32, 40, 44, 56, 60, 72, 76 & 11 & 4, 6, 8, 10\\
+3 & 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, & 14 & 8, 12\\
+  & 32, 34, 40, 44, 46 & 15 & 4, 8, 12\\
+5 & 12, 16, 20, 24 & 23 & 2, 4\\
+6 & 8, 12, 16, 20, 28 & &\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\smallskip
+Here $K$ counts shortest vectors. Our rank-$28$ example has type $6b$ (nonsquare
+ternary discriminant determinant). Teixeira treated type $6a$ in~\cite{IT}.
+\begin{center}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{.88\linewidth}{@{\extracolsep{\fill}}crrr@{\qquad\qquad}crrr@{}}
+\toprule
+$\ell$ & $n$ & $\mu$ & $K$ & $\ell$ & $n$ & $\mu$ & $K$\\
+\cmidrule(r){1-4}\cmidrule(l){5-8}
+2 & 56 & 8 & $2\,232\,720$ & 3 & 46 & 8 & $113\,850$\\
+2 & 60 & 8 & $867\,240$ & 6 & 28 & 8 & $5\,670$\\
+2 & 72 & 10 & $57\,915\,648$ & 7 & 22 & 8 & $4\,906$\\
+2 & 76 & 10 & $21\,373\,632$ &  & & &\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\newpage
+\section{Multiplicity at levels two and three}
+
+The following counts refer to extremal lattices. At level~$3$ in rank~$46$,
+only six of the $1\,600\,956$ classes for the indicated code admit a
+fixed-point-free isometry of order three.
+\begin{center}
+\renewcommand{\arraystretch}{1.07}
+\begin{tabular*}{.90\linewidth}{@{\extracolsep{\fill}}crrrr@{}}
+\toprule
+$\ell$ & Rank & $\mu$ & One fixed code & Overall lower bound\\
+\midrule
+2 & 56 & 8 & $2^{40}$ & $404\,479\,541\,533\,212\,672$\\
+2 & 60 & 8 & $2^{43}$ & $504\,850\,491\,809\,283\,008\,626\,688$\\
+3 & 32 & 6 & $2^{13}$ & $15\,899\,508\,900$\\
+3 & 34 & 6 & $2^{20}$ & $35\,221\,299\,404\,800$\\
+3 & 44 & 8 & $2\,799\,024$ & $7\,404\,137$\\
+3 & 46 & 8 & $1\,600\,956$ & $102\,710\,332$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\smallskip
+At level~$3$ two codes have identical parameters and weight enumerators.
+Even the joint moments of shell sizes agree through order~$14$. Yet one gives
+$2^{31}$ extremal choices before passage to isometry classes and the other gives none.
+
+\smallskip
+\noindent\textbf{Below the extremal bound.}
+At level~$3$ we obtain at least $347$ classes of minimum six in rank~$36$
+and more than $2^{615}$ classes of minimum sixteen in rank~$168$.
+At six other levels we give examples for fourteen pairs of level and
+rank with $\mu=b_\ell(n)-2$.
+
+\section{Odd unimodular lattices}
+
+\begin{theorem}
+Every extremal even unimodular lattice in rank $72$ yields an extremal odd
+unimodular lattice in rank $70$. We obtain $91$ kissing numbers at minimum six.
+\end{theorem}
+
+\begin{theorem}
+There are more than $2^{69}$ isometry classes of extremal odd unimodular
+lattices of rank $64$. One fixed stabilizer code gives more than $2^{68}$
+classes.
+\end{theorem}
+
+Our $49$ rank-64 examples of minimum six have kissing numbers
+\[
+  1\,267\,712+32\,768k,\qquad k\in\{0,1,\ldots,46,48,52\}.
+\]
+At $k=0$ the shadow has minimum six, so the lattice is $s$-extremal.
+Of our $49$ kissing numbers, $44$ differ from all six reported by Harada~\cite{H}.
+
+\section{Accompanying data}
+
+The repository includes $1\,752$ Gram matrices, the rank-$64$ generator and
+Magma checks for ranks $48$, $64$ and $72$. The rank-$72$ comparison combines
+four graphs on at most $480$ vertices with a Sylow argument and
+results of Nebe and Parker~\cite{NAut,NP}.
+In the full paper we will prove nonisometry for the rank-$64$ family and
+exhibit the common stabilizer code in rank~72. We expect to post it in late January 2027.
+
+\smallskip
+\noindent\textbf{Acknowledgment.}
+The idea of using stabilizer codes with $A_2$, $D_4$ and $E_8$ frames
+originated with the authors. We used ChatGPT (OpenAI) extensively to explore this idea,
+develop and correct arguments, write and check code, and draft text.
+
+\begin{thebibliography}{8}
+\bibitem{H} M. Harada, \emph{Extremal odd unimodular lattices in dimension $64$
+and extremal Type I $\mathbb Z_{2k}$-codes of length $64$}, \arx{2612.36750v1} (2026).
+\bibitem{King} O. King, \emph{A mass formula for unimodular lattices with no roots},
+Math. Comp. \textbf{72} (2003), 839--863.
+\bibitem{N48} G. Nebe, \emph{A fourth extremal even unimodular lattice of
+dimension $48$}, Discrete Math. \textbf{331} (2014), 133--136.
+\bibitem{N72} G. Nebe, \emph{An even unimodular $72$-dimensional lattice of
+minimum $8$}, J. Reine Angew. Math. \textbf{673} (2012), 237--247.
+\bibitem{NAut} G. Nebe, \emph{On automorphisms of extremal even unimodular
+lattices of dimension $48$}, \arx{1212.0865}, Thm.~6.2.
+\bibitem{NP} G. Nebe and R. Parker, \href{https://www.math.rwth-aachen.de/~Gabriele.Nebe/papers/goodneu.pdf}{\emph{On extremal even unimodular $72$-dimensional lattices}}, Thm.~1.4.
+\bibitem{S} R. Sakamoto, \emph{Two extremal even unimodular lattices of
+rank $88$}, \arx{2609.15633} (2026).
+\bibitem{IT} I. Teixeira, \emph{$A_2$-frames, negacyclic glue, and extremal strongly
+$6$-modular lattices}, \arx{2609.27148} (2026).
+\end{thebibliography}
+\end{document}
