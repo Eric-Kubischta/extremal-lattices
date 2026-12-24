@@ -2,7 +2,7 @@
 
 Eric Kubischta and Ian Teixeira · Research announcement
 
-Run Magma in the `checks/` directory with assertions enabled. Each command is independent. The mathematical checks were tested using separate integer computations. A full run in Magma is pending.
+Run Magma in the `checks/` directory with assertions enabled. Each command is independent. The mathematical checks were tested using separate integer computations.
 
 | Command | What it checks |
 | --- | --- |
