@@ -84,7 +84,7 @@ magma verify.m
 | Minimum by direct enumeration | 1,570 forms through rank 46 |
 | Kissing number by direct enumeration | 64 forms through rank 28 |
 
-A vector of the stated norm gives an upper bound on the minimum. The default run leaves larger minima, nonisometry, automorphism groups and family counts to separate arguments. Independent integer computations checked the matrices, maps, minima through rank 46 and kissing numbers through rank 28. We independently reproduced the rank-48, rank-64 and rank-72 calculations. A full run in Magma is pending.
+A vector of the stated norm gives an upper bound on the minimum. The default run leaves larger minima, nonisometry, automorphism groups and family counts to separate arguments. Independent integer computations checked the matrices, maps, minima through rank 46 and kissing numbers through rank 28. We independently reproduced the rank-48, rank-64 and rank-72 calculations.
 
 For individual checks, load the script once in an interactive Magma session. Loading it also runs the default checks.
 
